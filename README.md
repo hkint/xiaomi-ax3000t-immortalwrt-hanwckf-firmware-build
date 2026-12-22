@@ -1,4 +1,7 @@
+# 项目归档，建议跳转 [immortalwrt 25.12 build](https://github.com/hkint/xiaomi-ax3000t-immortalwrt-mtwifi-25.12)
+
 # xiaomi-ax3000t-immortalwrt-hanwckf-firmware-build
+
 
 ## Project Overview  
 
